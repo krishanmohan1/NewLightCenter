@@ -1,0 +1,39 @@
+.fade-up {
+  animation: fadeInUp 1s ease forwards;
+}
+
+.fade-up-delay {
+  opacity: 0;
+  animation: fadeInUp 1s ease forwards 0.5s;
+}
+
+.fade-up-more {
+  opacity: 0;
+  animation: fadeInUp 1s ease forwards 1s;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-item {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
